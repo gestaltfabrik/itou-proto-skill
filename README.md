@@ -54,7 +54,3 @@ vivante), évaluées en Node pur (aucun navigateur ni build requis).
 `.github/workflows/poll-upstream.yml` surveille itou-theme (cron + manuel), régénère le catalogue
 en cas d'évolution (détection par SHA), et **ouvre une PR** (jamais de push direct, le **merge est
 humain**). La PR n'est créée que si `catalog/` a réellement changé.
-
-> Note : ce fichier a dû être placé manuellement (l'écriture sous `.github/` par un agent est bloquée
-> par sécurité). Après le renommage `cache/ → catalog/`, **penser à remplacer `cache/` par `catalog/`
-> dans ce workflow** (gate `git diff` et `add-paths`), car je n'ai pas pu l'éditer.
