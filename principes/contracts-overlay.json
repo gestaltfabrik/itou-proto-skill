@@ -1,0 +1,9 @@
+{
+  "_README": "Overlay éditorial fusionné à la génération du catalogue. Clé = id du composant (slug du titre Storybook, ex. 'forms-buttons'). Champs optionnels par composant : useFor[] (quand l'utiliser), jobs[] (pour la decision-map), instead[] (alternatives), never[] (interdits ; chaque entrée = {text, checkedBy}). 'checkedBy' doit être un ID présent dans generator/check-ids.mjs, sinon 'no-check-yet'. Tout ce qui n'est pas ici est dérivé automatiquement des stories.",
+  "forms-buttons": {
+    "useFor": ["Déclencher une action", "Soumettre ou annuler un formulaire"],
+    "jobs": ["Déclencher une action", "Soumettre un formulaire"],
+    "instead": ["Pour aller vers une page : utiliser un lien <a>, pas un bouton"],
+    "never": [{ "text": "Utiliser un <div> cliquable au lieu de <button>/<a>", "checkedBy": "CLS-01" }]
+  }
+}

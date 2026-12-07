@@ -1,0 +1,15 @@
+{
+  "name": "itou-proto-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prototypage de maquettes HTML conformes au design system itou-theme, pour agents IA (chat interne, Claude Code, opencode).",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build:catalog": "node generator/build-catalog.mjs",
+    "check:update": "node generator/check-update.mjs",
+    "update": "node generator/update.mjs",
+    "verify": "node verify/verify.mjs",
+    "demo": "node generator/demo-build.mjs"
+  }
+}

@@ -1,0 +1,15 @@
+# itou-theme : design system (pour agents IA)
+
+> Thème UI (Bootstrap 5.3) de la plateforme Les emplois de l'inclusion. Version 3.6.3 (SHA 26d3777). Catalogue généré automatiquement depuis les stories Storybook d'itou-theme, à utiliser pour construire ET vérifier des maquettes conformes.
+
+## Catalogue généré (source de vérité : itou-theme)
+- [components.json](./components.json) : composants dérivés des stories (HTML rendu, classes, a11y, argTypes)
+- [legal-classes.json](./legal-classes.json) : allowlist complète des classes (CSS compilé)
+- [legal-values.json](./legal-values.json) : couleurs et espacements autorisés
+- [decision-map.md](./decision-map.md) : quel composant pour quel job (+ Instead)
+- [templates.json](./templates.json) : gabarits d'écran (sections/partials) pour démarrer un build
+- [rules.json](./rules.json) : référentiel des check IDs (contrats ↔ vérif)
+
+## Couche éditoriale (maintenue à la main, nôtre)
+- [principes.md](../principes/principes.md)
+- [redaction.md](../principes/redaction.md)

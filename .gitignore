@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+*.log
+# Le cache généré est versionné (bundlé avec le skill) ; décommenter pour l'exclure :
+# cache/

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: formulaire-conforme
+expected_outcome: |
+  Une page HTML de formulaire qui part d'un gabarit de page itou réel, où chaque
+  champ a un label associé, qui n'utilise que des composants du catalogue, et qui
+  passe la vérification (verify exit 0, score 100%).

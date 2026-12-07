@@ -1,0 +1,74 @@
+name: Synchro catalogue itou-theme (poll → PR)
+
+# Ce workflow vit DANS le repo du skill et surveille itou-theme. 
+# itou-theme reste une simple source (aucun workflow ajouté dans le repo distant).
+# Détection par SHA des chemins surveillés → régénération → PR. Le merge reste HUMAIN.
+
+on:
+  schedule:
+    - cron: "17 6 * * 1-5" # jours ouvrés, 06:17 UTC (minute décalée pour éviter l'heure pile)
+  workflow_dispatch: {} # déclenchement manuel
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: itou-sync
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout du skill
+        uses: actions/checkout@v4
+
+      - name: Checkout d'itou-theme (source de vérité)
+        uses: actions/checkout@v4
+        with:
+          repository: gip-inclusion/itou-theme
+          path: .itou-theme-src
+          fetch-depth: 0 # historique nécessaire pour `git log -1 -- <path>`
+
+      - name: Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Détecter l'amont + régénérer si évolution
+        env:
+          ITOU_SRC: ${{ github.workspace }}/.itou-theme-src
+        run: node generator/update.mjs
+
+      - name: Le catalogue a-t-il changé ?
+        id: diff
+        run: |
+          if git diff --quiet -- catalog/; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "Aucun changement du catalogue → pas de PR."
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git --no-pager diff --stat -- catalog/ manifest.json
+          fi
+
+      - name: Ouvrir une PR (validation humaine)
+        if: steps.diff.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: chore/itou-theme-sync
+          delete-branch: true
+          title: "chore: synchro du catalogue itou-theme"
+          commit-message: "chore: régénère le catalogue depuis itou-theme"
+          labels: itou-sync
+          add-paths: |
+            catalog/**
+            manifest.json
+          body: |
+            Mise à jour **automatique** du catalogue (poll → régénération depuis les stories d'itou-theme).
+
+            À faire avant de merger :
+            - relire le diff de `catalog/` (composants, decision-map, allowlist…) et de `manifest.json` (SHA/version) ;
+            - vérifier qu'aucune maquette de référence ne casse.
+
+            Le merge publie la nouvelle version du catalogue (mise à jour explicite).

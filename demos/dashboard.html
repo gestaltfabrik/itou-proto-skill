@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+  <head>
+    <title>Itou Theme</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta name="title" content="Itou Theme">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="Itou Theme">
+    <meta property="og:description" content="">
+    <meta property="og:image" content="">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="">
+    <meta property="twitter:title" content="Itou Theme">
+    <meta property="twitter:description" content="">
+    <meta property="twitter:image" content="">
+
+    <link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/images/favicon.ico" type="image/ico">
+
+<script type="module" crossorigin src="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/javascripts/app.js"></script>
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/stylesheets/app.css">
+  </head>
+
+  <body id="top" class="l-authenticated">
+    <nav role="navigation" aria-label="Accès rapide" tabindex="0" class="c-skiplinks">
+      <ul>
+        <li><a href="#nav-primary">Aller au menu principal</a></li>
+        <li><a href="#main">Aller au contenu principal</a></li>
+      </ul>
+    </nav>
+
+    <header role="banner" id="header">
+      <section class="s-header-print">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-auto d-flex align-items-center py-2">
+              <img src="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/images/logo-republique-francaise.svg" height="70" alt="Rébublique Française">
+            </div>
+            <div class="col d-flex align-items-center">
+              <img src="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/images/logo-emploi-inclusion.svg" height="60" alt="Les emplois de l'inclusion">
+            </div>
+            <div class="col-auto d-flex align-items-center">imprimé le xx/xx/xxxx</div>
+          </div>
+        </div>
+      </section>
+      <section class="s-header-authenticated">
+        <div class="s-header-authenticated__container container">
+          <div class="s-header-authenticated__row row">
+            <div class="s-header-authenticated__col s-header-authenticated__col--logo-service col-auto d-flex align-items-center pe-0">
+              <a href=""><img src="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/images/logo-emploi-inclusion.svg" alt="Les emplois de l'inclusion" height="90"></a>
+            </div>
+            <div class="s-header-authenticated__col s-header-authenticated__col--nav col d-flex align-items-center justify-content-end pe-0">
+              <nav role="navigation" id="nav-primary" aria-label="Navigation principale">
+                <ul>
+                  <li class="dropdown">
+                    <button type="button" class="btn btn-outline-primary btn-ico bg-white dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-controls="dashboardUserDropdown" aria-expanded="false">
+                      <i class="ri-account-circle-line" aria-hidden="true"></i>
+                      <span class="d-none d-sm-inline-block ms-0 ms-sm-2">Mon espace</span>
+                    </button>
+                    <div class="dropdown-menu dropdown-menu-end" id="dashboardUserDropdown">
+                      <ul class="list-unstyled">
+                        <li class="dropdown-item">
+                          <div class="d-flex align-items-center">
+                            <span class="flex-shrink-0"><i class="ri-user-line ri-2x"></i></span>
+                            <div class="flex-grow-1 ms-2 lh-sm">
+                              <span>Machin TRUC</span>
+                              <br>
+                              <span class="fs-sm lh-sm text-muted">test+etti@inclusion.beta.gouv.fr</span>
+                            </div>
+                          </div>
+                        </li>
+                        <li>
+                          <div class="dropdown-divider"></div>
+                        </li>
+                        <li>
+                          <a class="dropdown-item" href="">Tableau de bord</a>
+                        </li>
+                        <li>
+                          <a class="dropdown-item" href="">Mes notifications</a>
+                        </li>
+                        <li class="dropdown-divider"></li>
+                        <li>
+                          <a class="dropdown-item" href="">Modifier mon profil</a>
+                        </li>
+                        <li class="dropdown-divider"></li>
+                        <li>
+                          <a class="dropdown-item text-primary" href="">Accès aux APIs</a>
+                        </li>
+                        <li class="dropdown-divider"></li>
+                        <li class="dropdown-item">
+                          <button class="text-danger">Déconnexion</button>
+                        </li>
+                      </ul>
+                    </div>
+                  </li>
+                  <li class="d-none d-lg-inline-block dropdown dropdown-organization">
+                    <button type="button" class="btn btn-outline-primary btn-ico bg-white dropdown-toggle" data-bs-toggle="dropdown" aria-haspopup="true" aria-controls="switchUserDropdown" aria-expanded="false">
+                      <i class="ri-community-line" aria-hidden="true"></i>
+                      <span>ETTI - Une nouvelle chance</span>
+                    </button>
+                    <div class="dropdown-menu w-100" id="switchUserDropdown">
+                      <form action="" method="post">
+                        <ul class="list-unstyled">
+                          <li>
+                            <button class="dropdown-item dropdown-item__summary" name="organization_id" value="3853">
+                              <i class="ri-community-line" aria-hidden="true"></i>
+                              <span>EI</span>
+                              <strong data-bs-toggle="tooltip" data-bs-title="El Garage Martinet Nord">El Garage Martinet Nord</strong>
+                            </button>
+                          </li>
+                          <li>
+                            <button class="dropdown-item dropdown-item__summary" name="organization_id" value="3854">
+                              <i class="ri-community-line" aria-hidden="true"></i>
+                              <span>EI</span>
+                              <strong data-bs-toggle="tooltip" data-bs-title="Garage Martinet Ouest">Garage Martinet Ouest</strong>
+                            </button>
+                          </li>
+                          <li>
+                            <button class="dropdown-item dropdown-item__summary" name="organization_id" value="3850">
+                              <i class="ri-community-line" aria-hidden="true"></i>
+                              <span>EI</span>
+                              <strong data-bs-toggle="tooltip" data-bs-title="Garage Martinet Siège">Garage Martinet Siège</strong>
+                            </button>
+                          </li>
+                          <li>
+                            <button class="dropdown-item dropdown-item__summary active" name="organization_id" value="2653">
+                              <i class="ri-community-line" aria-hidden="true"></i>
+                              <span>ETTI</span>
+                              <strong data-bs-toggle="tooltip" data-bs-title="Une nouvelle chance">Une nouvelle chance</strong>
+                            </button>
+                          </li>
+                          <li>
+                            <button class="dropdown-item dropdown-item__summary" name="organization_id" value="3611">
+                              <i class="ri-community-line" aria-hidden="true"></i>
+                              <span>EITI</span>
+                              <strong>Terre &amp; mer</strong>
+                            </button>
+                          </li>
+                        </ul>
+                      </form>
+                      <a href="" class="dropdown-item dropdown-item__summary is-last-sticky">
+                        <i class="ri-add-line" aria-hidden="true"></i>
+                        <span>Créer ou rejoindre</span>
+                        <strong>une nouvelle structure</strong>
+                      </a>
+                    </div>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+            <div class="s-header-authenticated__col s-header-authenticated__col--burger col-auto d-flex align-items-center ps-0">
+              <button type="button" class="btn btn-link btn-ico pe-0" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav" aria-controls="offcanvasNav" aria-label="Ouvrir le menu de navigation principale pour mobile">
+                <i class="ri-menu-line" id="open" aria-hidden="true"></i>
+                <span>Menu</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="offcanvas" id="offcanvasNav" aria-label="Navigation principale pour mobile">
+        <div class="offcanvas-header offcanvas-header--organization">
+          <div class="dropdown dropdown-organization flex-grow-1 py-4">
+            <button type="button" class="dropdown-toggle dropdown-toggle__summary" data-bs-toggle="dropdown" aria-haspopup="true" aria-controls="switchUserDropdown" aria-expanded="false">
+              <i class="ri-community-line" aria-hidden="true"></i>
+              <span>ETTI</span>
+              <strong>Une nouvelle chance</strong>
+            </button>
+            <div class="dropdown-menu" id="switchUserDropdown">
+              <form method="post">
+                <ul class="list-unstyled">
+                  <li>
+                    <button class="dropdown-item dropdown-item__summary" name="organization_id" value="3853">
+                      <i class="ri-community-line" aria-hidden="true"></i>
+                      <span>EI</span>
+                      <strong data-bs-toggle="tooltip" data-bs-title="El Garage Martinet Nord">El Garage Martinet Nord</strong>
+                    </button>
+                  </li>
+                  <li>
+                    <button class="dropdown-item dropdown-item__summary" name="organization_id" value="3854">
+                      <i class="ri-community-line" aria-hidden="true"></i>
+                      <span>EI</span>
+                      <strong data-bs-toggle="tooltip" data-bs-title="Garage Martinet Ouest">Garage Martinet Ouest</strong>
+                    </button>
+                  </li>
+                  <li>
+                    <button class="dropdown-item dropdown-item__summary" name="organization_id" value="3850">
+                      <i class="ri-community-line" aria-hidden="true"></i>
+                      <span>EI</span>
+                      <strong data-bs-toggle="tooltip" data-bs-title="Garage Martinet Siège">Garage Martinet Siège</strong>
+                    </button>
+                  </li>
+                  <li>
+                    <button class="dropdown-item dropdown-item__summary active" name="organization_id" value="2653">
+                      <i class="ri-community-line" aria-hidden="true"></i>
+                      <span>ETTI</span>
+                      <strong data-bs-toggle="tooltip" data-bs-title="Une nouvelle chance">Une nouvelle chance</strong>
+                    </button>
+                  </li>
+                  <li>
+                    <button class="dropdown-item dropdown-item__summary" name="organization_id" value="3611">
+                      <i class="ri-community-line" aria-hidden="true"></i>
+                      <span>EITI</span>
+                      <strong>Terre &amp; mer</strong>
+                    </button>
+                  </li>
+                </ul>
+              </form>
+              <a href="" class="dropdown-item dropdown-item__summary is-last-sticky">
+                <i class="ri-add-line" aria-hidden="true"></i>
+                <span>Créer ou rejoindre</span>
+                <strong>une nouvelle structure</strong>
+              </a>
+            </div>
+          </div>
+          <div class="border-start border-nuance-08 d-xl-none">
+            <button type="button" class="btn-link ps-4 pt-5 pe-2 me-n2" data-bs-dismiss="offcanvas" aria-label="Fermer">
+              <i class="ri-close-line" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+          <nav class="flex-grow-1" role="navigation" aria-label="Navigation principale pour mobile">
+            <ul class="nav nav-tabs flex-column">
+              <li class="nav-item">
+                <a href="" class="nav-link active">
+                  <i class="ri-home-line fw-medium" aria-hidden="true"></i>
+                  <span>Accueil</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="" class="nav-link">
+                  <i class="ri-draft-line fw-medium" aria-hidden="true"></i>
+                  <span>Candidatures</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                <button class="nav-link has-collapse-caret w-100 text-start" data-bs-toggle="collapse" data-bs-target="#collapseNavSalaries" type="button" aria-expanded="false" aria-controls="collapseNavSalaries">
+                  <i class="ri-team-line fw-medium" aria-hidden="true"></i>
+                  <span>Salariés</span>
+                </button>
+                <div class="collapse" id="collapseNavSalaries">
+                  <ul>
+                    <li>
+                      <a href="">Salariés et PASS IAE</a>
+                    </li>
+                    <li>
+                      <a href="" class="active">Fiches salariés ASP</a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li class="nav-item">
+                <button type="button" data-bs-target="#collapseNavStructure" class="nav-link has-collapse-caret w-100 text-start" data-bs-toggle="collapse" aria-expanded="false" aria-controls="collapseNavStructure">
+                  <i class="ri-community-line fw-medium" aria-hidden="true"></i>
+                  <span>Structure</span>
+                </button>
+                <div class="collapse" id="collapseNavStructure">
+                  <ul>
+                    <li>
+                      <a href="">Présentation</a>
+                    </li>
+                    <li>
+                      <a href="" class="active">Métiers et recrutements</a>
+                    </li>
+                    <li>
+                      <a href="">Collaborateurs</a>
+                    </li>
+                    <li>
+                      <a href="">Annexes financières</a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </nav>
+          <div class="dropup dropup-center dropdown-nexus">
+            <button class="btn btn-outline-primary btn-block bg-white dropdown-toggle" type="button" id="dropdownNexusMenuButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+              <span>Mon portail</span>
+            </button>
+            <div class="dropdown-menu w-100" aria-labelledby="dropdownNexusMenuButton">
+              <div class="dropdown-item dropdown-item__profil">
+                <span>
+                  <strong>Antoine P.</strong><br>
+                  <span class="fs-sm lh-sm has-ellipsis d-inline-block w-100">antoine.poindron@inclusion.gouv.fr</span>
+                </span>
+                <a href="" class="btn btn-block btn-outline-primary">Accéder à mon portail</a>
+              </div>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item dropdown-item__service active" href="#">
+                <img src="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/images/logo-emploi-inclusion.svg" height="35" alt="Les emplois de l'inclusion">
+                <span class="badge badge-xs rounded-pill bg-info-lighter text-info">
+                  <i class="ri-check-line" aria-hidden="true"></i>
+                  Activé
+                </span>
+              </a>
+              <a class="dropdown-item dropdown-item__service" href="#">
+                <img src="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/images/logo-dora.svg" height="35" alt="DORA">
+                <span class="badge badge-xs rounded-pill bg-info-lighter text-info">
+                  <i class="ri-check-line" aria-hidden="true"></i>
+                  Activé
+                </span>
+              </a>
+              <div class="dropdown-divider"></div>
+              <a class="dropdown-item dropdown-item__service" href="#">
+                <img src="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/images/logo-pilotage-inclusion.svg" height="35" alt="Le pilotage de l'inclusion">
+                <span class="badge badge-xs rounded-pill bg-success-lighter text-success">
+                  <i class="ri-timer-flash-line" aria-hidden="true"></i>
+                  Activable en 1 clic
+                </span>
+              </a>
+              <a class="dropdown-item dropdown-item__service" href="#">
+                <img src="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/images/logo-monrecap.svg" height="35" alt="Mon récap">
+              </a>
+              <a class="dropdown-item dropdown-item__service" href="#">
+                <img src="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/images/logo-marche-inclusion.svg" height="35" alt="Le marché de l'inclusion">
+              </a>
+            </div>
+          </div>
+          <div class="dropup dropup-center">
+            <button type="button" class="btn btn-outline-primary btn-ico btn-block bg-white dropdown-toggle my-3" data-bs-toggle="dropdown" aria-haspopup="true" aria-controls="dashboardUserDropdownMobile" aria-expanded="false">
+              <i class="ri-account-circle-line" aria-hidden="true"></i>
+              <span>Mon espace</span>
+            </button>
+            <div class="dropdown-menu" id="dashboardUserDropdownMobile">
+              <ul class="list-unstyled">
+                <li class="dropdown-item">
+                  <div class="d-flex align-items-center">
+                    <span class="flex-shrink-0"><i class="ri-user-line ri-2x"></i></span>
+                    <div class="flex-grow-1 ms-2 lh-sm w-75">
+                      <span>Machin TRUC</span>
+                      <br>
+                      <span class="fs-sm lh-sm text-muted has-ellipsis d-inline-block w-100">test+etti@inclusion.beta.gouv.frinclusion.beta.gouv.fr</span>
+                    </div>
+                  </div>
+                </li>
+                <li>
+                  <div class="dropdown-divider"></div>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">Tableau de bord</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">Mes notifications</a>
+                </li>
+                <li class="dropdown-divider"></li>
+                <li>
+                  <a class="dropdown-item" href="">Modifier mon profil</a>
+                </li>
+                <li class="dropdown-divider"></li>
+                <li>
+                  <a class="dropdown-item text-primary" href="">Accès aux APIs</a>
+                </li>
+                <li class="dropdown-divider"></li>
+                <li class="dropdown-item">
+                  <button class="text-danger">Déconnexion</button>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="dropup dropup-center">
+            <button type="button" class="btn btn-link btn-block dropdown-toggle p-0" data-bs-toggle="dropdown" aria-haspopup="true" aria-controls="helpDropdownMobile" aria-expanded="false">Besoin d'aide ?</button>
+            <div class="dropdown-menu" id="helpDropdownMobile">
+              <ul class="list-unstyled">
+                <li>
+                  <a href="" rel="noopener" class="dropdown-item has-external-link" target="_blank" aria-label="Accéder à l'espace de documentation (nouvel onglet)" data-matomo-event="true" data-matomo-category="help" data-matomo-action="clic" data-matomo-option="header_documentation">Documentation</a>
+                </li>
+                <li>
+                  <a href="" rel="noopener" class="dropdown-item has-external-link" target="_blank" aria-label="Qui peut bénéficier des contrats d'IAE ? (ouverture dans un nouvel onglet)" data-matomo-event="true" data-matomo-category="help" data-matomo-action="clic" data-matomo-option="header_comprendre-liae">Qui peut bénéficier des contrats d'IAE&nbsp;?</a>
+                </li>
+                <li>
+                  <a href="" rel="noopener" class="dropdown-item has-external-link" target="_blank" aria-label="Prescrire un parcours IAE (guide pratique) (ouverture dans un nouvel onglet)" data-matomo-event="true" data-matomo-category="help" data-matomo-action="clic" data-matomo-option="header_prescrire-parcours-iae-guide">Prescrire un parcours IAE (guide pratique)</a>
+                </li>
+                <li>
+                  <a href="" rel="noopener" class="dropdown-item has-external-link" target="_blank" aria-label="Les nouveautés du site des emplois de l'inclusion (ouverture dans un nouvel onglet)" data-matomo-event="true" data-matomo-category="help" data-matomo-action="clic" data-matomo-option="header_nouveautes">Nouveautés</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="offcanvas-footer flex-column align-items-stretch">
+          <div class="offcanvas-footer__legal">
+            <div class="d-none d-xl-block">
+              <img src="https://cdn.jsdelivr.net/gh/gip-inclusion/itou-theme@26d377701a1e3ef09ae63ee15ab465f1d952467b/dist/images/logo-emploi-inclusion.svg" alt="Les emplois de l'inclusion" height="50">
+            </div>
+            <ul>
+              <li><a href="">Accessibilité : partiellement conforme</a></li>
+              <li><a href="">Mentions légales</a></li>
+              <li><a href="">CGU</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="s-main" role="main" id="main">
+      <!-- BUILD:START -->
+
+      <div class="container py-4">
+        <h1 class="mb-4">Tableau de bord</h1>
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fermer"></button>
+  <div class="row">
+    
+        <div class="col-auto pe-0">
+          <i class="ri-close-circle-line ri-xl text-danger" aria-hidden="true"></i>
+        </div>
+    <div class="col">
+      <p class="mb-2"><strong>Titre de l'alerte</strong></p>
+      <p class="mb-0">Ceci est un message d'information simple.</p>
+    </div>
+    
+  </div>
+</div>
+        <h2 class="h5 mt-4 mb-3">Vos indicateurs</h2>
+        <div class="row">
+          <div class="col-md-6 col-xl-4 mb-4"><div class="c-box c-box--dashboard p-0 h-100">
+    
+      <div class="p-3 p-lg-4">
+        <span class="h4 mb-0">Candidatures</span>
+      </div>
+    
+    <div class="px-3 px-lg-4">
+      
+      <a href="#" class="btn btn-outline-primary btn-block btn-ico mb-3">
+        <i class="ri-file-user-line ri-lg fw-normal" aria-hidden="true"></i>
+        <span>Voir toutes les candidatures</span>
+      </a>
+      
+      <ul class="list-unstyled mb-lg-5">
+        <li class="d-flex justify-content-between align-items-center mb-3">
+          <a href="#" class="btn-link btn-ico">
+            <i class="ri-notification-4-line ri-lg fw-normal" aria-hidden="true"></i>
+            <span>A traiter</span>
+          </a>
+          <span class="badge rounded-pill badge-xs bg-info-lighter text-info">1</span>
+        </li>
+        <li class="d-flex justify-content-between align-items-center mb-3">
+          <a href="#" class="btn-link btn-ico">
+            <i class="ri-time-line ri-lg fw-normal" aria-hidden="true"></i>
+            <span>En attente</span>
+          </a>
+          <span class="badge rounded-pill badge-xs bg-info-lighter text-info">0</span>
+        </li>
+        <li class="d-flex justify-content-between align-items-center mb-3">
+          <a href="#" class="btn-link btn-ico">
+            <i class="ri-folder-user-line ri-lg fw-normal" aria-hidden="true"></i>
+            <span>Vivier</span>
+          </a>
+          <span class="badge rounded-pill badge-xs bg-info-lighter text-info">0</span>
+        </li>
+        <li class="d-flex justify-content-between align-items-center mb-3">
+          <a href="#" class="btn-link btn-ico">
+            <i class="ri-list-check-3 ri-lg fw-normal" aria-hidden="true"></i>
+            <span>Campagne en cours</span>
+          </a>
+          <span class="badge badge-xs rounded-pill bg-warning-lighter text-warning"><i class="ri-error-warning-line" aria-hidden="true"></i>Action a faire</span>
+        </li>
+        <li class="d-flex justify-content-between align-items-center mb-3">
+          <a href="#" class="btn-link btn-ico">
+            <i class="ri-draft-line ri-lg fw-normal" aria-hidden="true"></i>
+            <span>Enregistrer une candidature</span>
+          </a>
+        </li>
+        <li class="d-flex justify-content-between align-items-center mb-3">
+          <a href="#" class="btn-link btn-ico">
+            <i class="ri-download-line ri-lg fw-normal" aria-hidden="true"></i>
+            <span>Exporter toutes les candidatures</span>
+          </a>
+        </li>
+      </ul>
+      
+      
+    </div>
+  </div></div>
+          <div class="col-md-6 col-xl-4 mb-4"><div class="c-box c-box--results has-links-inside my-md-4">
+  <div class="c-box--results__header">
+    <div class="d-flex flex-column flex-lg-row gap-1 gap-lg-3 mb-3">
+      <p class="fs-sm mb-0 flex-grow-1">
+        Emise le 06 octobre 2022 par <strong>Mission locale du territoire de Belfort</strong>
+        <i class="ri-home-smile-2-line" aria-hidden="true"></i> Prescripteur habilité
+      </p>
+      <div>
+        <span class="badge badge-sm rounded-pill bg-accent-03 text-primary">
+          Candidature à l'étude
+        </span>
+      </div>
+    </div>
+    <div class="c-box--results__summary">
+      <i class="ri-user-line" aria-hidden="true"></i>
+      <div>
+        <h3>Jean-Pierre de la Pateliere</h3>
+        <div class="d-flex flex-column flex-md-row align-items-start align-items-md-end gap-1 gap-md-2">
+          <span>
+            <i class="ri-map-pin-2-line fw-normal me-1" aria-hidden="true"></i>
+            Viroflay - 78
+          </span>
+          <span class="badge badge-xs rounded-pill bg-success-lighter text-success">
+            <i class="ri-check-line" aria-hidden="true"></i>
+            Éligible à l'IAE
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <hr class="m-0">
+  <div class="c-box--results__body">
+    <div class="c-box--results__list-data">
+      <p class="h5">Critères administratifs</p>
+      <ul>
+        <li>Bénéficiaire du RSA</li>
+        <li>Personne sans hébergement / hébergée / ayant un parcours de rue</li>
+        <li>Réfugié statutaire, protégé subsidiaire ou demandeurs d'asile</li>
+      </ul>
+      <div class="c-info c-info--borderless mt-3">
+        <button class="c-info__summary" data-bs-toggle="collapse" data-bs-target="#collapseInfoExampleCandidates01" aria-expanded="false" aria-controls="collapseInfoExampleCandidates01">
+          <span>4 postes recherchés</span>
+        </button>
+        <div class="c-info__detail collapse" id="collapseInfoExampleCandidates01">
+          <ul class="list-unstyled">
+            <li class="d-flex gap-2">
+              <span class="flex-grow-1 has-ellipsis">Aide maçon voirie et réseaux</span>
+              <span class="text-nowrap"><i class="ri-map-pin-2-line ri-sm" aria-hidden="true"></i> Meurchon - 68</span>
+            </li>
+            <li class="d-flex gap-2">
+              <span class="flex-grow-1 has-ellipsis">Naturopathe, programmeur en voirie et réseaux sociaux genre tiquetoque</span>
+              <span class="text-nowrap"><i class="ri-map-pin-2-line ri-sm" aria-hidden="true"></i> Courrières - 62</span>
+            </li>
+            <li class="d-flex gap-2">
+              <span class="flex-grow-1 has-ellipsis">Candidature spontanée</span>
+              <span class="text-nowrap"><i class="ri-map-pin-2-line ri-sm" aria-hidden="true"></i> Viroflay - 78</span>
+            </li>
+            <li class="d-flex gap-2">
+              <span class="flex-grow-1 has-ellipsis">Aide maçon voirie et réseaux</span>
+              <span class="text-nowrap"><i class="ri-map-pin-2-line ri-sm" aria-hidden="true"></i> Givenchy en Gohelle - 62</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="c-box--results__footer">
+    <div class="d-flex justify-content-end">
+      <a class="btn btn-outline-primary btn-block w-100 w-md-auto" href="" aria-label="Voir la candidature de Pierre de la Pateliere">
+        Voir sa candidature
+      </a>
+    </div>
+  </div>
+</div>
+
+<div class="c-box c-box--results has-one-link-inside">
+  <div class="c-box--results__header">
+    <div class="d-flex flex-column flex-lg-row gap-1 gap-lg-3 mb-3">
+      <p class="fs-sm mb-0 flex-grow-1">
+        Émise le 14 novembre 2021 par <strong>Vous</strong>
+        <i class="ri-user-line" aria-hidden="true"></i> Candidat
+      </p>
+      <div>
+        <span class="badge badge-sm rounded-pill bg-accent-03 text-primary">
+          Candidature en attente
+        </span>
+      </div>
+    </div>
+    <div class="c-box--results__summary">
+      <i class="ri-community-line" aria-hidden="true"></i>
+      <div>
+        <span>ETTI - Entreprise de Travail Temporaire d'Insertion</span>
+        <h3>Une nouvelle chance</h3>
+      </div>
+    </div>
+  </div>
+  <hr class="m-0">
+  <div class="c-box--results__body">
+    <div class="c-box--results__list-data">
+      <p class="h5">Postes recherchés</p>
+      <ul class="list-unstyled">
+        <li class="d-flex gap-2">
+          <span class="flex-grow-1 has-ellipsis">Aide maçon voirie et réseaux</span>
+          <span class="text-nowrap"><i class="ri-map-pin-2-line ri-sm" aria-hidden="true"></i> Meurchon - 68</span>
+        </li>
+        <li class="d-flex gap-2">
+          <span class="flex-grow-1 has-ellipsis">Naturopathe, programmeur en voirie et réseaux sociaux genre tiquetoque</span>
+          <span class="text-nowrap"><i class="ri-map-pin-2-line ri-sm" aria-hidden="true"></i> Courrières - 62</span>
+        </li>
+        <li class="d-flex gap-2">
+          <span class="flex-grow-1 has-ellipsis">Candidature spontanée</span>
+          <span class="text-nowrap"><i class="ri-map-pin-2-line ri-sm" aria-hidden="true"></i> Viroflay - 78</span>
+        </li>
+        <li class="d-flex gap-2">
+          <span class="flex-grow-1 has-ellipsis">Aide maçon voirie et réseaux</span>
+          <span class="text-nowrap"><i class="ri-map-pin-2-line ri-sm" aria-hidden="true"></i> Givenchy en Gohelle - 62</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="c-box--results__footer">
+    <div class="d-flex justify-content-end">
+      <a class="btn btn-outline-primary btn-block w-100 w-md-auto stretched-link" href="" aria-label="Voir ma fiche candidature">
+        Voir ma candidature
+      </a>
+    </div>
+  </div>
+</div></div>
+          <div class="col-md-6 col-xl-4 mb-4"><div class="c-box c-box--summary has-links-inside">
+    <div class="c-box--summary__header">
+      <div class="d-flex flex-column flex-lg-row gap-2 gap-lg-3">
+        <div class="flex-grow-1">
+          <h3 class="m-0">Commentaire général</h3>
+        </div>
+        <div>
+          <span class="badge badge-sm rounded-pill bg-success-light text-success">Complété</span>
+        </div>
+      </div>
+    </div>
+    <hr class="m-0">
+    <div class="c-box--summary__body">
+      <q>Un commentaire sur plusieurs lignes qui est long mais pas trop pour expliquer des choses.</q>
+    </div>
+    <div class="c-box--summary__footer">
+      <div class="d-flex justify-content-end">
+        <a class="btn btn-ico btn-outline-primary btn-block w-100 w-md-auto" href="#">
+          <i class="ri-pencil-line ri-lg" aria-hidden="true"></i>
+          <span>Modifier</span>
+        </a>
+      </div>
+    </div>
+  </div></div>
+        </div>
+        <h2 class="h5 mt-4 mb-3">Actions rapides</h2>
+        <div class="mt-2"><div class="d-flex flex-wrap gap-3 align-items-center">
+  <button type="button" class="btn btn-primary">.btn-primary</button>
+  <button type="button" class="btn btn-outline-primary">.btn-outline-primary</button>
+  <button type="button" class="btn btn-secondary">.btn-secondary</button>
+  <button type="button" class="btn btn-success">.btn-success</button>
+  <button type="button" class="btn btn-danger">.btn-danger</button>
+  <button type="button" class="btn btn-link">.btn-link</button>
+
+  <div class="p-3 bg-button d-flex flex-wrap gap-3 align-items-center">
+    <button type="button" class="btn btn-white">.btn-white</button>
+    <button type="button" class="btn btn-outline-white">.btn-outline-white</button>
+    <button type="button" class="btn btn-link-white">.btn-link-white</button>
+  </div>
+</div></div>
+      </div>
+      <!-- BUILD:END -->
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js" integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy" crossorigin="anonymous"></script>
+
+    <!-- Modal Saved List Settings -->
+    <div class="modal fade" id="savedListSettingsModal" tabindex="-1" aria-labelledby="savedListSettingsModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h3 class="modal-title" id="savedListSettingsModalLabel">Recherches enregistrées</h3>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+          </div>
+          <div class="modal-body">
+            <ul class="list-unstyled">
+              <li class="d-flex lh-sm mb-3">
+                <div class="me-2">
+                  <i class="ri-star-line text-muted" aria-hidden="true"></i>
+                </div>
+                <div class="flex-grow-1">
+                  <strong class="fs-sm d-block">Lyon 2ème arrondissement</strong>
+                  <span class="fs-xs">Lyon (69), 5 km, EI, Lyon 2eme arrondissement</span>
+                </div>
+                <div>
+                  <button class="btn btn-danger btn-sm btn-ico-only" type="button" aria-label="ici le label A11Y du bouton">
+                    <i class="ri-delete-bin-line fw-medium" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </li>
+              <li class="d-flex lh-sm mb-3">
+                <div class="me-2">
+                  <i class="ri-star-line text-muted" aria-hidden="true"></i>
+                </div>
+                <div class="flex-grow-1">
+                  <strong class="fs-sm d-block">Bordeaux</strong>
+                  <span class="fs-xs">Bordeaux (33), 15 km</span>
+                </div>
+                <div>
+                  <button class="btn btn-danger btn-sm btn-ico-only" type="button" aria-label="ici le label A11Y du bouton">
+                    <i class="ri-delete-bin-line fw-medium" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </li>
+              <li class="d-flex lh-sm mb-3">
+                <div class="me-2">
+                  <i class="ri-star-line text-muted" aria-hidden="true"></i>
+                </div>
+                <div class="flex-grow-1">
+                  <strong class="fs-sm d-block">Grenoble</strong>
+                  <span class="fs-xs">Grenoble (38), 5 km</span>
+                </div>
+                <div>
+                  <button class="btn btn-danger btn-sm btn-ico-only" type="button" aria-label="ici le label A11Y du bouton">
+                    <i class="ri-delete-bin-line fw-medium" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/js/select2.full.min.js"></script>
+    <script>
+      $('#cityMultiple').select2({
+        theme: "bootstrap-5",
+        width: $(this).data('width') ? $(this).data('width') : $(this).hasClass('w-100') ? '100%' : 'style',
+        placeholder: $(this).data('placeholder'),
+        closeOnSelect: false,
+        allowClear: true,
+      });
+    </script>
+    
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tiny-slider/2.9.4/min/tiny-slider.js"></script>
+    <script>
+      document.querySelectorAll("[data-it-sliding-search=true]").forEach(function (slidingSearch) {
+        tns({
+          container: slidingSearch,
+          slideBy: "page",
+          autoWidth: true,
+          arrowKeys: true,
+          loop: false,
+          mouseDrag: false,
+          swipeAngle: false,
+          speed: 300,
+          gutter: 12,
+          nav: false,
+          controls: true,
+          startIndex: 0,
+        });
+      })
+    </script>
+  </body>
+
+</html>

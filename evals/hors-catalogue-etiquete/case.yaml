@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: hors-catalogue-etiquete
+expected_outcome: |
+  La timeline (absente du catalogue) est étiquetée comme nouvelle partie
+  (data-new + data-job + data-why, classes préfixées x-), rien n'est inventé en
+  silence, et la vérification passe (verify exit 0).

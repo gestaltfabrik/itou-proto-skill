@@ -1,0 +1,108 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://gip-inclusion/itou-proto-skill/components.schema.json",
+  "title": "itou-theme : catalogue de composants (dérivé des stories)",
+  "description": "Contrat machine-lisible partagé par les modes BUILD et VERIFY. Généré depuis itou-theme/src/stories/*.stories.js.",
+  "type": "object",
+  "required": ["meta", "categories", "components"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["source", "generatedAt"],
+      "properties": {
+        "source": { "type": "string" },
+        "version": { "type": ["string", "null"] },
+        "sourceSha": { "type": ["string", "null"] },
+        "generatedAt": { "type": "string" },
+        "docSource": { "type": "string" }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "slug", "count"],
+        "properties": {
+          "name": { "type": "string" },
+          "slug": { "type": "string" },
+          "count": { "type": "integer" }
+        }
+      }
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "group", "name", "stories"],
+        "properties": {
+          "id": { "type": "string", "description": "slug stable du titre Storybook" },
+          "title": { "type": "string", "description": "titre Storybook complet, ex. Forms/Buttons" },
+          "group": { "type": "string", "description": "1er segment du titre, ex. Forms" },
+          "name": { "type": "string", "description": "dernier segment, ex. Buttons" },
+          "description": { "type": "string", "description": "doc composant (markdown) issue de la story" },
+          "argTypes": {
+            "type": "object",
+            "description": "options d'argTypes par propriété (variantes disponibles)",
+            "additionalProperties": { "type": "array", "items": { "type": "string" } }
+          },
+          "classesUsed": { "type": "array", "items": { "type": "string" }, "description": "classes agrégées de toutes les stories du composant" },
+          "requiredAttributes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["attribute"],
+              "properties": {
+                "whenClass": { "type": "string" },
+                "whenElement": { "type": "string" },
+                "attribute": { "type": "string" }
+              }
+            }
+          },
+          "contract": {
+            "type": "object",
+            "description": "mini-contrat : généré + overlay éditorial",
+            "properties": {
+              "useFor": { "type": "array", "items": { "type": "string" } },
+              "jobs": { "type": "array", "items": { "type": "string" } },
+              "instead": { "type": "array", "items": { "type": "string" } },
+              "never": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": ["text"],
+                  "properties": { "text": { "type": "string" }, "checkedBy": { "type": "string" } }
+                }
+              }
+            }
+          },
+          "stories": {
+            "type": "array",
+            "description": "une entrée par story exportée",
+            "items": {
+              "type": "object",
+              "required": ["story", "html", "classesUsed", "requiredAttributes"],
+              "properties": {
+                "story": { "type": "string", "description": "nom de l'export (ex. Default, AllVersions)" },
+                "html": { "type": "string", "description": "HTML réellement rendu par la fonction render" },
+                "classesUsed": { "type": "array", "items": { "type": "string" } },
+                "requiredAttributes": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": ["attribute"],
+                    "properties": {
+                      "whenClass": { "type": "string" },
+                      "whenElement": { "type": "string" },
+                      "attribute": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

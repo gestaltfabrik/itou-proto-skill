@@ -1,0 +1,352 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-03T20:09:08.702Z"
+  },
+  "rows": [
+    {
+      "job": "Accordion",
+      "component": "Components/Accordion",
+      "instead": "aucun"
+    },
+    {
+      "job": "Alerts",
+      "component": "Components/Alerts",
+      "instead": "aucun"
+    },
+    {
+      "job": "ArticleCols01",
+      "component": "Sections/ArticleCols01",
+      "instead": "aucun"
+    },
+    {
+      "job": "ArticleFigure01",
+      "component": "Sections/ArticleFigure01",
+      "instead": "aucun"
+    },
+    {
+      "job": "ArticlePicture01",
+      "component": "Sections/ArticlePicture01",
+      "instead": "aucun"
+    },
+    {
+      "job": "Badges",
+      "component": "Components/Badges",
+      "instead": "aucun"
+    },
+    {
+      "job": "BadgesGroup",
+      "component": "Components/BadgesGroup",
+      "instead": "aucun"
+    },
+    {
+      "job": "Bootstrap",
+      "component": "Utilities/Bootstrap",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box",
+      "component": "Components/Box",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box Action",
+      "component": "Components/Box Action",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box Dashboard",
+      "component": "Components/Box Dashboard",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box Detail",
+      "component": "Pages/Box Detail",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box Organization",
+      "component": "Components/Box Organization",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box Partenaire",
+      "component": "Components/Box Partenaire",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box PASS",
+      "component": "Components/Box PASS",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box Results",
+      "component": "Components/Box Results",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box Sidebar",
+      "component": "Components/Box Sidebar",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box Summary",
+      "component": "Components/Box Summary",
+      "instead": "aucun"
+    },
+    {
+      "job": "Buttons Custom",
+      "component": "Forms/Buttons Custom",
+      "instead": "aucun"
+    },
+    {
+      "job": "ButtonsGroup",
+      "component": "Forms/ButtonsGroup",
+      "instead": "aucun"
+    },
+    {
+      "job": "Cards",
+      "component": "Components/Cards",
+      "instead": "aucun"
+    },
+    {
+      "job": "Checkbox",
+      "component": "Forms/Checkbox",
+      "instead": "aucun"
+    },
+    {
+      "job": "Collapse",
+      "component": "Components/Collapse",
+      "instead": "aucun"
+    },
+    {
+      "job": "Colors",
+      "component": "Utilities/Colors",
+      "instead": "aucun"
+    },
+    {
+      "job": "Déclencher une action",
+      "component": "Forms/Buttons",
+      "instead": "Pour aller vers une page : utiliser un lien <a>, pas un bouton"
+    },
+    {
+      "job": "Dropdown",
+      "component": "Components/Dropdown",
+      "instead": "aucun"
+    },
+    {
+      "job": "Duet Date Picker",
+      "component": "Libraries/Duet Date Picker",
+      "instead": "aucun"
+    },
+    {
+      "job": "Form",
+      "component": "Components/Form",
+      "instead": "aucun"
+    },
+    {
+      "job": "Form Detail",
+      "component": "Pages/Form Detail",
+      "instead": "aucun"
+    },
+    {
+      "job": "Global Alert",
+      "component": "Components/Global Alert",
+      "instead": "aucun"
+    },
+    {
+      "job": "Grid",
+      "component": "Utilities/Grid",
+      "instead": "aucun"
+    },
+    {
+      "job": "HomeTitle01",
+      "component": "Sections/HomeTitle01",
+      "instead": "aucun"
+    },
+    {
+      "job": "Horizontal Rules",
+      "component": "Utilities/Horizontal Rules",
+      "instead": "aucun"
+    },
+    {
+      "job": "Icons",
+      "component": "Utilities/Icons",
+      "instead": "aucun"
+    },
+    {
+      "job": "Images",
+      "component": "Utilities/Images",
+      "instead": "aucun"
+    },
+    {
+      "job": "Info",
+      "component": "Components/Info",
+      "instead": "aucun"
+    },
+    {
+      "job": "Input Select Textarea",
+      "component": "Forms/Input Select Textarea",
+      "instead": "aucun"
+    },
+    {
+      "job": "InputGroup",
+      "component": "Forms/InputGroup",
+      "instead": "aucun"
+    },
+    {
+      "job": "Intro.js",
+      "component": "Libraries/Intro.js",
+      "instead": "aucun"
+    },
+    {
+      "job": "List data",
+      "component": "Components/List data",
+      "instead": "aucun"
+    },
+    {
+      "job": "List group",
+      "component": "Components/List group",
+      "instead": "aucun"
+    },
+    {
+      "job": "List step",
+      "component": "Components/List step",
+      "instead": "aucun"
+    },
+    {
+      "job": "Logos",
+      "component": "Utilities/Logos",
+      "instead": "aucun"
+    },
+    {
+      "job": "Modal",
+      "component": "Components/Modal",
+      "instead": "aucun"
+    },
+    {
+      "job": "Navinfo",
+      "component": "Components/Navinfo",
+      "instead": "aucun"
+    },
+    {
+      "job": "PageMenu01",
+      "component": "Sections/PageMenu01",
+      "instead": "aucun"
+    },
+    {
+      "job": "Popovers",
+      "component": "Components/Popovers",
+      "instead": "aucun"
+    },
+    {
+      "job": "Radio",
+      "component": "Forms/Radio",
+      "instead": "aucun"
+    },
+    {
+      "job": "Remix Icons",
+      "component": "Libraries/Remix Icons",
+      "instead": "aucun"
+    },
+    {
+      "job": "Select2",
+      "component": "Libraries/Select2",
+      "instead": "aucun"
+    },
+    {
+      "job": "Sizing",
+      "component": "Utilities/Sizing",
+      "instead": "aucun"
+    },
+    {
+      "job": "Soumettre un formulaire",
+      "component": "Forms/Buttons",
+      "instead": "Pour aller vers une page : utiliser un lien <a>, pas un bouton"
+    },
+    {
+      "job": "Spacing",
+      "component": "Utilities/Spacing",
+      "instead": "aucun"
+    },
+    {
+      "job": "Spinner",
+      "component": "Components/Spinner",
+      "instead": "aucun"
+    },
+    {
+      "job": "Stepper",
+      "component": "Components/Stepper",
+      "instead": "aucun"
+    },
+    {
+      "job": "Switch",
+      "component": "Forms/Switch",
+      "instead": "aucun"
+    },
+    {
+      "job": "Table",
+      "component": "Components/Table",
+      "instead": "aucun"
+    },
+    {
+      "job": "Tabs",
+      "component": "Components/Tabs",
+      "instead": "aucun"
+    },
+    {
+      "job": "Tabs01",
+      "component": "Sections/Tabs01",
+      "instead": "aucun"
+    },
+    {
+      "job": "Tags",
+      "component": "Components/Tags",
+      "instead": "aucun"
+    },
+    {
+      "job": "Tarte au citron",
+      "component": "Libraries/Tarte au citron",
+      "instead": "aucun"
+    },
+    {
+      "job": "Text Utilities",
+      "component": "Utilities/Text Utilities",
+      "instead": "aucun"
+    },
+    {
+      "job": "Tiny Slider",
+      "component": "Libraries/Tiny Slider",
+      "instead": "aucun"
+    },
+    {
+      "job": "Title",
+      "component": "Components/Title",
+      "instead": "aucun"
+    },
+    {
+      "job": "Title01",
+      "component": "Sections/Title01",
+      "instead": "aucun"
+    },
+    {
+      "job": "Title02",
+      "component": "Sections/Title02",
+      "instead": "aucun"
+    },
+    {
+      "job": "Toasts",
+      "component": "Components/Toasts",
+      "instead": "aucun"
+    },
+    {
+      "job": "Tooltips",
+      "component": "Components/Tooltips",
+      "instead": "aucun"
+    },
+    {
+      "job": "Typography",
+      "component": "Utilities/Typography",
+      "instead": "aucun"
+    }
+  ]
+}
