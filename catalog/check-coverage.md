@@ -1,6 +1,6 @@
 # Couverture des checks
 
-> 56 / 56 interdits (`never`) ont un check automatique.
+> 60 / 60 interdits (`never`) ont un check automatique.
 
 | Composant | Never | Checked by |
 |-----------|-------|------------|
@@ -48,12 +48,16 @@
 | Pages/Box Detail | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Pages/Form Detail | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Sections/PageMenu01 | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
+| Pages/Liste de résultats | Bouton icône seule sans aria-label | A11Y-BTN |
+| Pages/Liste de résultats | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
+| Pages/Fiche Service | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Libraries/Remix Icons | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Components/Spinner | Image sans attribut alt | A11Y-IMG |
 | Components/Table | Bouton icône seule sans aria-label | A11Y-BTN |
 | Components/Table | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Components/Tabs | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Sections/Tabs01 | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
+| Sections/TabsSynthesis01 | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Components/Tags | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Libraries/Tiny Slider | Image sans attribut alt | A11Y-IMG |
 | Components/Title | Icône ri-* décorative sans aria-hidden | A11Y-ICON |

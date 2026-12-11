@@ -1,17 +1,17 @@
 {
   "source": "https://github.com/gip-inclusion/itou-theme",
-  "pinnedVersion": "3.6.3",
-  "pinnedSha": "26d377701a1e3ef09ae63ee15ab465f1d952467b",
+  "pinnedVersion": "3.7.2",
+  "pinnedSha": "dda985cc70ac04d48c0901356c2ba12acde3c4e6",
   "watched": {
-    "src/stylesheets": "19d2f4e0532b89144db5e5017aec6a818f44909f",
-    "src/stories": "d831708a6811bd8b5116ae4d36f26dfd0120d40d"
+    "src/stylesheets": "97908cdd44971ff6165e62e952790ea21a673490",
+    "src/stories": "97908cdd44971ff6165e62e952790ea21a673490"
   },
   "installedAt": "2026-12-02T16:26:59.186Z",
-  "lastCheckedAt": "2026-12-03T20:09:08.702Z",
-  "lastUpdatedAt": "2026-12-03T20:09:08.702Z",
+  "lastCheckedAt": "2026-12-11T23:38:36.803Z",
+  "lastUpdatedAt": "2026-12-11T23:38:36.803Z",
   "docHashes": {
-    "components.json": "3b140c6b9cdb3cdef2f5eb31aef19230236a2d5c034d5f3b2bb1d1330348b604",
-    "legal-classes.json": "e3dac8a7c8e3e34245bc484cdbe0a5dd949b3a8334f2a7d312a2909a584d8429",
-    "legal-values.json": "51c265ce0e63666115e6e4f9b7de63132c14baa773794d94a6f620c4764099d8"
+    "components.json": "1a6e10a5339185490e3885f546b3cfba3363646b02b4fa7b0cedc3c40d759494",
+    "legal-classes.json": "d75125ccc5146b2eab003e57b56c6daed3a2997293cc7332d50781a010d24cb2",
+    "legal-values.json": "6b32b17e6ff85306542d45fc250461c02b9aafda7f35aa21e7c2e0d6d00d32f0"
   }
 }

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T20:09:08.702Z"
+    "generatedAt": "2026-12-11T23:38:36.803Z"
   },
   "rows": [
     {
@@ -139,6 +139,11 @@
       "instead": "aucun"
     },
     {
+      "job": "Fiche Service",
+      "component": "Pages/Fiche Service",
+      "instead": "aucun"
+    },
+    {
       "job": "Form",
       "component": "Components/Form",
       "instead": "aucun"
@@ -211,6 +216,11 @@
     {
       "job": "List step",
       "component": "Components/List step",
+      "instead": "aucun"
+    },
+    {
+      "job": "Liste de résultats",
+      "component": "Pages/Liste de résultats",
       "instead": "aucun"
     },
     {
@@ -296,6 +306,11 @@
     {
       "job": "Tabs01",
       "component": "Sections/Tabs01",
+      "instead": "aucun"
+    },
+    {
+      "job": "TabsSynthesis01",
+      "component": "Sections/TabsSynthesis01",
       "instead": "aucun"
     },
     {
