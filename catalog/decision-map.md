@@ -31,6 +31,7 @@
 | Déclencher une action | Forms/Buttons | Pour aller vers une page : utiliser un lien <a>, pas un bouton |
 | Dropdown | Components/Dropdown | aucun |
 | Duet Date Picker | Libraries/Duet Date Picker | aucun |
+| Fiche Service | Pages/Fiche Service | aucun |
 | Form | Components/Form | aucun |
 | Form Detail | Pages/Form Detail | aucun |
 | Global Alert | Components/Global Alert | aucun |
@@ -46,6 +47,7 @@
 | List data | Components/List data | aucun |
 | List group | Components/List group | aucun |
 | List step | Components/List step | aucun |
+| Liste de résultats | Pages/Liste de résultats | aucun |
 | Logos | Utilities/Logos | aucun |
 | Modal | Components/Modal | aucun |
 | Navinfo | Components/Navinfo | aucun |
@@ -63,6 +65,7 @@
 | Table | Components/Table | aucun |
 | Tabs | Components/Tabs | aucun |
 | Tabs01 | Sections/Tabs01 | aucun |
+| TabsSynthesis01 | Sections/TabsSynthesis01 | aucun |
 | Tags | Components/Tags | aucun |
 | Tarte au citron | Libraries/Tarte au citron | aucun |
 | Text Utilities | Utilities/Text Utilities | aucun |

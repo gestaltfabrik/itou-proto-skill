@@ -1,6 +1,6 @@
 # itou-theme : design system (pour agents IA)
 
-> Thème UI (Bootstrap 5.3) de la plateforme Les emplois de l'inclusion. Version 3.6.3 (SHA 26d3777). Catalogue généré automatiquement depuis les stories Storybook d'itou-theme, à utiliser pour construire ET vérifier des maquettes conformes.
+> Thème UI (Bootstrap 5.3) de la plateforme Les emplois de l'inclusion. Version 3.7.2 (SHA dda985c). Catalogue généré automatiquement depuis les stories Storybook d'itou-theme, à utiliser pour construire ET vérifier des maquettes conformes.
 
 ## Catalogue généré (source de vérité : itou-theme)
 - [components.json](./components.json) : composants dérivés des stories (HTML rendu, classes, a11y, argTypes)
