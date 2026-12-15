@@ -50,6 +50,18 @@ jobs:
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
             git --no-pager diff --stat -- catalog/ manifest.json
+            {
+              echo "Mise à jour **automatique** du catalogue (poll → régénération depuis les stories d'itou-theme)."
+              echo
+              node generator/changelog.mjs
+              echo
+              echo "---"
+              echo "À faire avant de merger :"
+              echo "- relire le diff de \`catalog/\` et de \`manifest.json\` (SHA/version) ;"
+              echo "- vérifier qu'aucune maquette de référence ne casse."
+              echo
+              echo "Le merge publie la nouvelle version du catalogue (mise à jour explicite)."
+            } > "$RUNNER_TEMP/pr-body.md"
           fi
 
       - name: Ouvrir une PR (validation humaine)
@@ -64,11 +76,4 @@ jobs:
           add-paths: |
             catalog/**
             manifest.json
-          body: |
-            Mise à jour **automatique** du catalogue (poll → régénération depuis les stories d'itou-theme).
-
-            À faire avant de merger :
-            - relire le diff de `catalog/` (composants, decision-map, allowlist…) et de `manifest.json` (SHA/version) ;
-            - vérifier qu'aucune maquette de référence ne casse.
-
-            Le merge publie la nouvelle version du catalogue (mise à jour explicite).
+          body-path: ${{ runner.temp }}/pr-body.md
