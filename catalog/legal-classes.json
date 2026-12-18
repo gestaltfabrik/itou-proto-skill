@@ -1,9 +1,9 @@
 {
   "meta": {
     "source": "dist/stylesheets/app.css",
-    "generatedAt": "2026-12-15T09:58:51.046Z"
+    "generatedAt": "2026-12-18T12:53:41.992Z"
   },
-  "count": 8216,
+  "count": 8218,
   "classes": [
     "CodeMirror",
     "CodeMirror-focused",
@@ -7843,12 +7843,14 @@
     "tarteaucitronPlus",
     "tarteaucitronReadmoreSeparator",
     "tarteaucitronSelfLink",
+    "tarteaucitronServiceDescription",
     "tarteaucitronSize-bottom",
     "tarteaucitronSize-middle",
     "tarteaucitronSize-popup",
     "tarteaucitronSize-top",
     "tarteaucitronStatusInfo",
     "tarteaucitronTitle",
+    "tarteaucitronTitleBanner",
     "td-action",
     "testimonial",
     "testimonial-footer",

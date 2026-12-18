@@ -1,6 +1,6 @@
 # Couverture des checks
 
-> 60 / 60 interdits (`never`) ont un check automatique.
+> 61 / 61 interdits (`never`) ont un check automatique.
 
 | Composant | Never | Checked by |
 |-----------|-------|------------|
@@ -13,6 +13,7 @@
 | Components/Box | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Components/Box Action | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Components/Box Dashboard | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
+| Components/Box No Results | Image sans attribut alt | A11Y-IMG |
 | Components/Box Organization | Icône ri-* décorative sans aria-hidden | A11Y-ICON |
 | Components/Box Partenaire | Image sans attribut alt | A11Y-IMG |
 | Components/Box PASS | Icône ri-* décorative sans aria-hidden | A11Y-ICON |

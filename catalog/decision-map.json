@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-15T09:58:51.046Z"
+    "generatedAt": "2026-12-18T12:53:41.992Z"
   },
   "rows": [
     {
@@ -61,6 +61,11 @@
     {
       "job": "Box Detail",
       "component": "Pages/Box Detail",
+      "instead": "aucun"
+    },
+    {
+      "job": "Box No Results",
+      "component": "Components/Box No Results",
       "instead": "aucun"
     },
     {
