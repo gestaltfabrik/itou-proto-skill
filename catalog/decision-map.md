@@ -16,6 +16,7 @@
 | Box Action | Components/Box Action | aucun |
 | Box Dashboard | Components/Box Dashboard | aucun |
 | Box Detail | Pages/Box Detail | aucun |
+| Box No Results | Components/Box No Results | aucun |
 | Box Organization | Components/Box Organization | aucun |
 | Box Partenaire | Components/Box Partenaire | aucun |
 | Box PASS | Components/Box PASS | aucun |
